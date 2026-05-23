@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Scene Graph Evaluations</title>
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#models" aria-label="Scene Graph Evaluations">
+          <span>Scene Graph Evaluations</span>
+        </a>
+        <nav class="nav" aria-label="Dashboard navigation">
+          <a href="#models" data-page-link="models">Leaderboard</a>
+          <a href="#comparison" data-page-link="comparison">Training metrics</a>
+          <a href="#evaluations" data-page-link="evaluations">Evaluation images</a>
+          <a href="#articles" data-page-link="articles">Articles</a>
+          <a id="wandbProjectLink" href="#" target="_blank" rel="noreferrer">W&B</a>
+          <button id="themeToggle" class="theme-toggle" type="button">Dark</button>
+        </nav>
+      </div>
+    </header>
+
+    <section id="controls" class="controls inline-controls" aria-label="Dashboard settings" hidden>
+        <div class="control-row">
+          <label>
+            View
+            <select id="chartMetric"></select>
+          </label>
+          <label>
+            Line
+            <select id="lineMetric"></select>
+          </label>
+          <label>
+            Smooth
+            <select id="curveSmoothing"></select>
+          </label>
+          <label>
+            Architecture
+            <select id="architectureFilter"></select>
+          </label>
+          <label>
+            Runs
+            <select id="curationFilter"></select>
+          </label>
+          <label>
+            Min Epochs
+            <select id="epochFilter"></select>
+          </label>
+          <label>
+            Window
+            <select id="recencyFilter"></select>
+          </label>
+        </div>
+        <details class="line-picker">
+          <summary id="linePickerSummary">Trend lines</summary>
+          <div id="lineToggles" class="line-toggles"></div>
+        </details>
+    </section>
+
+    <main>
+      <section id="models" class="page page-wide">
+        <div class="page-heading">
+          <div>
+            <h1 id="modelsTitle">Leaderboard</h1>
+            <p id="modelsDescription" class="page-description"></p>
+          </div>
+          <div class="page-actions">
+            <div class="benchmark-switch" data-benchmark-switch></div>
+            <button class="inline-filter-toggle" type="button" data-filter-toggle aria-expanded="false" aria-controls="controls">settings</button>
+          </div>
+        </div>
+        <div data-controls-host></div>
+        <div class="plot-area plot-large">
+          <svg id="modelPlot" role="img" aria-label="Model performance plot"></svg>
+          <aside id="modelPointPanel" class="comparison-point-panel model-point-panel" aria-label="Leaderboard point details" hidden></aside>
+        </div>
+        <div id="modelTable" class="plain-table"></div>
+      </section>
+
+      <section id="comparison" class="page page-wide">
+        <div class="page-heading">
+          <div>
+            <h1 id="comparisonTitle">Training Curves</h1>
+            <p id="comparisonDescription" class="page-description"></p>
+          </div>
+          <div class="page-actions">
+            <div class="benchmark-switch" data-benchmark-switch></div>
+            <div class="action-links">
+              <button class="inline-filter-toggle" type="button" id="comparisonModelsToggle" aria-expanded="false" aria-controls="comparisonModels">models overview</button>
+              <button class="inline-filter-toggle" type="button" data-filter-toggle aria-expanded="false" aria-controls="controls">settings</button>
+            </div>
+          </div>
+        </div>
+        <div data-controls-host></div>
+        <div class="comparison-layout">
+          <div class="plot-area plot-large">
+            <svg id="comparisonPlot" role="img" aria-label="Training curves plot"></svg>
+            <aside id="comparisonModels" class="comparison-models" aria-label="Compared models"></aside>
+            <aside id="comparisonPointPanel" class="comparison-point-panel" aria-label="Training point details" hidden></aside>
+          </div>
+        </div>
+        <div id="comparisonTable" class="plain-table"></div>
+      </section>
+
+      <section id="run" class="page page-wide">
+        <div id="runDetailPage"></div>
+      </section>
+
+      <section id="evaluations" class="page page-wide">
+        <div class="page-heading">
+          <div>
+            <h1 id="evaluationsTitle">Evaluation Images</h1>
+            <p id="evaluationsDescription" class="page-description"></p>
+          </div>
+        </div>
+        <div id="evaluationsPage"></div>
+      </section>
+
+      <section id="articles" class="page page-wide article-page">
+        <div class="page-heading">
+          <div>
+            <h1 id="articlesTitle">Articles</h1>
+            <p id="articlesDescription" class="page-description"></p>
+          </div>
+        </div>
+        <div id="articlesPage"></div>
+      </section>
+    </main>
+
+    <script src="assets/app.js"></script>
+  </body>
+</html>

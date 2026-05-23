@@ -1,0 +1,12 @@
+{
+  "evaluation_examples_by_dataset": {
+    "hoiverse": "data/snapshots/2026-05-23/datasets/hoiverse/evaluation_examples.json",
+    "indoorvg": "data/snapshots/2026-05-23/datasets/indoorvg/evaluation_examples.json",
+    "pascal_part": "data/snapshots/2026-05-23/datasets/pascal_part/evaluation_examples.json",
+    "psg": "data/snapshots/2026-05-23/datasets/psg/evaluation_examples.json",
+    "vg150": "data/snapshots/2026-05-23/datasets/vg150/evaluation_examples.json"
+  },
+  "evaluations_url": "data/snapshots/2026-05-23/evaluations.json",
+  "generated_at": "2026-05-23T15:58:50+00:00",
+  "snapshot_date": "2026-05-23"
+}

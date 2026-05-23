@@ -1,0 +1,50 @@
+pages:
+  leaderboard:
+    nav_label: Leaderboard
+    title: Scene Graph Leaderboard
+    description: Evaluation scores by release day. Rows open compact run pages.
+  comparison:
+    nav_label: Training metrics
+    title: Training metrics
+    description: Training histories by benchmark.
+  evaluations:
+    nav_label: Evaluation images
+    title: Evaluation Images
+    description: Per-image fixed-set evaluation results for the selected model run.
+  articles:
+    nav_label: Articles
+    title: Articles
+    description:
+  run:
+    title: Run Result
+    architecture_history_title: Architecture Evolution
+    architecture_history_description: Direct lineage is highlighted; related versions of the same architecture class remain visible for context.
+evaluation_images:
+  copy_source_images: true
+architectures:
+  bidirectional_conditioning:
+    title: Bidirectional Conditioning
+    description: Relation-conditioned scene-graph architecture with bidirectional object-pair context.
+  frequency_prior:
+    title: Frequency Prior
+    description: Dataset-frequency baseline used as a compact calibration reference for relation prediction.
+  pair_prior:
+    title: Pair Prior
+    description: Pair-centric prior architecture for lightweight connector verification and baseline comparison.
+model_pages:
+  # Optional fields: header, summary, text, pdf, html, url, code_url, and references.
+  # Local assets can live under site/, for example `papers/model-paper.pdf`.
+  architectures:
+    bidirectional_conditioning:
+      section_title: Model Notes
+      text: |
+        Bidirectional Conditioning uses object-pair features in both subject-to-object and object-to-subject directions before relation scoring. In this dashboard it is used as a compact connector-compatible model rather than a full detector-backed paper reproduction.
+
+        The page title and references are curated from `site/data/site.yaml`, so the frontend does not need to expose internal training or W&B run names.
+      references:
+        # - label: Paper PDF
+        #   url: papers/bidirectional-conditioning.pdf
+  runs:
+    eval_indoorvg_indoorvg__bidirectional_conditioning_minimal:
+      header: Bidirectional Conditioning on IndoorVG
+      summary: IndoorVG evaluation for the bidirectional conditioning model.

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "introducing-scenex-5-5",
+    "title": "Introducing sceneX 5.5",
+    "date": "2027-05-23",
+    "author": "Scene Graph Generations",
+    "kind": "Model release",
+    "summary": "sceneX 5.5 is our strongest scene graph model family yet, with variants for real-time previews, readable review workflows, and high-accuracy offline evaluation.",
+    "markdown": "articles/introducing-scenex-5-5.md",
+    "run_ids": [],
+    "tags": ["release", "sceneX-5.5"],
+    "figures": [
+      {
+        "id": "visual-reasoning-index",
+        "src": "assets/articles/scenex-5-5-visual-reasoning-index-light.svg",
+        "dark_src": "assets/articles/scenex-5-5-visual-reasoning-index-dark.svg",
+        "title": "SceneX Visual Reasoning Index",
+        "caption": "An aggregate index over object grounding, relation recall, and long-image graph consistency, shown on a log-scale output-token axis.",
+        "alt": "Line chart comparing sceneX-5.5 fundiert with sceneX-5.4 and frontier scene graph models."
+      },
+      {
+        "id": "evaluation-suite",
+        "src": "assets/articles/scenex-5-5-evaluation-suite-light.svg",
+        "dark_src": "assets/articles/scenex-5-5-evaluation-suite-dark.svg",
+        "title": "Scene Graph Evaluation Suite",
+        "caption": "Relation F1 results across scene graph style datasets.",
+        "alt": "Grouped bar chart showing sceneX-5.5 fundiert above sceneX-5.4 and Pair Prior on VG150, IndoorVG, Hoiverse, and Pascal Part."
+      },
+      {
+        "id": "latency-frontier",
+        "src": "assets/articles/scenex-5-5-latency-frontier-light.svg",
+        "dark_src": "assets/articles/scenex-5-5-latency-frontier-dark.svg",
+        "title": "Latency Capability Frontier",
+        "caption": "A deployment frontier for the schnell, klar, and fundiert operating points.",
+        "alt": "Scatter plot showing sceneX-5.5 schnell as fast, sceneX-5.5 klar as balanced, and sceneX-5.5 fundiert as most capable."
+      }
+    ],
+    "model_references": [
+      {
+        "name": "Bidirectional Conditioning",
+        "dataset": "Pascal Part",
+        "score": 0.95334485288735,
+        "href": "#model/bidirectional-conditioning-pascal-part",
+        "training_href": "#training/d8cop6yw",
+        "evaluation_href": "#evaluation/bxm8hc1b"
+      },
+      {
+        "name": "Sgg Benchmark",
+        "dataset": "Pascal Part",
+        "score": 0.9526380365760397,
+        "href": "#model/sgg-benchmark-pascal-part",
+        "training_href": "#training/dmshedn4",
+        "evaluation_href": "#evaluation/ejmiqxat"
+      },
+      {
+        "name": "Bidirectional Conditioning",
+        "dataset": "Hoiverse",
+        "score": 0.24821084849816039,
+        "href": "#model/bidirectional-conditioning-hoiverse",
+        "training_href": "#training/0e549vtr",
+        "evaluation_href": "#evaluation/7f4fccej"
+      },
+      {
+        "name": "Pair Prior",
+        "dataset": "IndoorVG",
+        "score": 0.05977801652676125,
+        "href": "#model/pair-prior-indoorvg",
+        "training_href": "#training/cmnttkru",
+        "evaluation_href": "#evaluation/2c6s3zxp"
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="title desc">
+  <title id="title">Latency Capability Frontier</title>
+  <desc id="desc">A scatter plot showing the capability and latency tradeoff of sceneX 5.5 schnell, klar, and fundiert.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; }
+      .title { fill: #111417; font-size: 26px; font-weight: 700; }
+      .brand { fill: #57636b; font-size: 14px; font-weight: 700; }
+      .subtitle { fill: #57636b; font-size: 14px; }
+      .legend { fill: #111417; font-size: 13px; }
+      .tick { fill: #57636b; font-size: 13px; }
+      .axis { fill: #111417; font-size: 14px; }
+      .value { fill: #111417; font-size: 12px; font-weight: 700; }
+      .label { fill: #111417; font-size: 13px; font-weight: 700; }
+      .fine { fill: #7a858c; font-size: 12px; }
+      .grid { stroke: #edf2f3; stroke-width: 1; }
+      .axis-line { stroke: #b9c4c9; stroke-width: 1.2; }
+    </style>
+  </defs>
+  <text x="58" y="58" class="title">Latency Capability Frontier</text>
+  <text x="58" y="84" class="subtitle">Each sceneX 5.5 variant targets a different operating point.</text>
+  <text x="858" y="58" text-anchor="end" class="brand">sceneX</text>
+  <line x1="106" y1="486" x2="890" y2="486" class="grid"/>
+  <text x="90" y="491" text-anchor="end" class="tick">45</text>
+  <line x1="106" y1="414.8" x2="890" y2="414.8" class="grid"/>
+  <text x="90" y="419.8" text-anchor="end" class="tick">55</text>
+  <line x1="106" y1="343.6" x2="890" y2="343.6" class="grid"/>
+  <text x="90" y="348.6" text-anchor="end" class="tick">65</text>
+  <line x1="106" y1="272.4" x2="890" y2="272.4" class="grid"/>
+  <text x="90" y="277.4" text-anchor="end" class="tick">75</text>
+  <line x1="106" y1="201.2" x2="890" y2="201.2" class="grid"/>
+  <text x="90" y="206.2" text-anchor="end" class="tick">85</text>
+  <line x1="106" y1="130" x2="890" y2="130" class="grid"/>
+  <text x="90" y="135" text-anchor="end" class="tick">95</text>
+  <line x1="106" y1="486" x2="890" y2="486" class="axis-line"/>
+  <line x1="106" y1="130" x2="106" y2="486" class="axis-line"/>
+  <line x1="106" y1="486" x2="106" y2="493" class="axis-line"/>
+  <text x="106" y="518" text-anchor="middle" class="tick">20 ms</text>
+  <line x1="302" y1="486" x2="302" y2="493" class="axis-line"/>
+  <text x="302" y="518" text-anchor="middle" class="tick">40 ms</text>
+  <line x1="498" y1="486" x2="498" y2="493" class="axis-line"/>
+  <text x="498" y="518" text-anchor="middle" class="tick">80 ms</text>
+  <line x1="694" y1="486" x2="694" y2="493" class="axis-line"/>
+  <text x="694" y="518" text-anchor="middle" class="tick">160 ms</text>
+  <line x1="890" y1="486" x2="890" y2="493" class="axis-line"/>
+  <text x="890" y="518" text-anchor="middle" class="tick">320 ms</text>
+  <path d="M201.1 356.4 L479.8 259.6 L730.4 155.6" fill="none" stroke="#90caf9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+  <circle cx="201.1" cy="356.4" r="7" fill="#aed581"/>
+  <text x="213.1" y="344.4" text-anchor="start" class="label">sceneX-5.5 schnell</text>
+  <text x="213.1" y="361.4" text-anchor="start" class="fine">63.2 index, 28 ms</text>
+  <circle cx="479.8" cy="259.6" r="7" fill="#90caf9"/>
+  <text x="491.8" y="247.6" text-anchor="start" class="label">sceneX-5.5 klar</text>
+  <text x="491.8" y="264.6" text-anchor="start" class="fine">76.8 index, 75 ms</text>
+  <circle cx="730.4" cy="155.6" r="7" fill="#80cbc4"/>
+  <text x="718.4" y="141.6" text-anchor="end" class="label">sceneX-5.5 fundiert</text>
+  <text x="718.4" y="158.6" text-anchor="end" class="fine">91.4 index, 182 ms</text>
+  <circle cx="656.2" cy="276" r="7" fill="#b39ddb"/>
+  <text x="668.2" y="296" text-anchor="start" class="label">sceneX-5.4</text>
+  <text x="668.2" y="313" text-anchor="start" class="fine">74.5 index, 140 ms</text>
+  <circle cx="353.6" cy="439" r="7" fill="#ffb77a"/>
+  <text x="365.6" y="459" text-anchor="start" class="label">Pair Prior</text>
+  <text x="365.6" y="476" text-anchor="start" class="fine">51.6 index, 48 ms</text>
+  <text x="498" y="562" text-anchor="middle" class="axis">Median image-to-graph latency on Orchard-Edge (log scale)</text>
+  <text x="48" y="308" text-anchor="middle" class="axis" transform="rotate(-90 48 308)">Scene Graph Reasoning Index</text>
+</svg>
